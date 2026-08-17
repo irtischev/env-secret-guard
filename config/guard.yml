@@ -1,0 +1,8 @@
+# Env Secret Guard defaults.
+# Keep allowlist entries narrow and documented.
+severity: block
+max_line_length: 240
+allowlist:
+  - AKIAIOSFODNN7EXAMPLE
+  - example-private-key
+  - fixture_token_value
