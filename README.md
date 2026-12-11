@@ -41,6 +41,11 @@ Edit `config/guard.yml` to raise or lower `max_line_length` and to add
 literal allowlist entries for fixtures. The default allowlist includes
 documentation examples, not production values.
 
+### Allowlist policy
+
+Add an allowlist entry only after confirming the value is a fixture. Prefer
+the shortest substring that identifies the fixture.
+
 ## Tests
 
 ```sh
